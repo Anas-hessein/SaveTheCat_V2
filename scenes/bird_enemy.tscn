@@ -1,0 +1,128 @@
+[gd_scene format=3 uid="uid://bos58ulxyvemx"]
+
+[ext_resource type="Script" uid="uid://c21wffqlb8sry" path="res://script/bird_enemy.gd" id="1_73c7o"]
+[ext_resource type="Texture2D" uid="uid://bkdoj0d5w3412" path="res://assets/Outline/MiniBird.png" id="1_byph2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_73c7o"]
+atlas = ExtResource("1_byph2")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r8h4e"]
+atlas = ExtResource("1_byph2")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t6077"]
+atlas = ExtResource("1_byph2")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kbd0b"]
+atlas = ExtResource("1_byph2")
+region = Rect2(0, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wbu43"]
+atlas = ExtResource("1_byph2")
+region = Rect2(16, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2i4qp"]
+atlas = ExtResource("1_byph2")
+region = Rect2(32, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2mrbk"]
+atlas = ExtResource("1_byph2")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fviyf"]
+atlas = ExtResource("1_byph2")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kamfn"]
+atlas = ExtResource("1_byph2")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_00krn"]
+atlas = ExtResource("1_byph2")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kp7tu"]
+atlas = ExtResource("1_byph2")
+region = Rect2(0, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v3q67"]
+atlas = ExtResource("1_byph2")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_se517"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_73c7o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r8h4e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t6077")
+}],
+"loop": true,
+"name": &"attack",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kbd0b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wbu43")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2i4qp")
+}],
+"loop": true,
+"name": &"death",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2mrbk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fviyf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kamfn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_00krn")
+}],
+"loop": true,
+"name": &"fly",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kp7tu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v3q67")
+}],
+"loop": true,
+"name": &"hit",
+"speed": 7.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_byph2"]
+radius = 18.0
+height = 39.0
+
+[node name="BirdEnemy" type="CharacterBody2D" unique_id=502408039]
+script = ExtResource("1_73c7o")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1473230899]
+scale = Vector2(4.92, 4.92)
+sprite_frames = SubResource("SpriteFrames_se517")
+animation = &"hit"
+frame_progress = 0.02912455
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=493696988]
+position = Vector2(3, 15.5)
+shape = SubResource("CapsuleShape2D_byph2")

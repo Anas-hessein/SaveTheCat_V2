@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://dimukugd04v0o"]
 
-[ext_resource type="Texture2D" uid="uid://bji4u87y4ql7k" path="res://assets/Ocean_5/5.png" id="1_qxsv6"]
+[ext_resource type="Script" uid="uid://b1x8d0x6fluo8" path="res://script/lobby_level.gd" id="1_6ykjv"]
+[ext_resource type="Texture2D" uid="uid://bji4u87y4ql7k" path="res://assets/backgrounds/Ocean_5/5.png" id="2_6ykjv"]
 [ext_resource type="Texture2D" uid="uid://x53rhiejfiad" path="res://assets/sheet.png" id="2_w1dqb"]
+[ext_resource type="PackedScene" uid="uid://x37ogllew5qs" path="res://scenes/player.tscn" id="3_w1dqb"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6ykjv"]
 texture = ExtResource("2_w1dqb")
@@ -110,20 +112,35 @@ texture = ExtResource("2_w1dqb")
 sources/1 = SubResource("TileSetAtlasSource_6ykjv")
 
 [node name="LobbyLevel" type="Node2D" unique_id=1853234328]
+script = ExtResource("1_6ykjv")
 
 [node name="BackgroundSprites" type="StaticBody2D" parent="." unique_id=399357212]
 
 [node name="Background" type="Sprite2D" parent="BackgroundSprites" unique_id=1162329001]
 position = Vector2(125.00001, -39)
 scale = Vector2(0.15017359, 0.1501736)
-texture = ExtResource("1_qxsv6")
+texture = ExtResource("2_6ykjv")
 
 [node name="GroundTileMap" type="TileMap" parent="BackgroundSprites" unique_id=1501841367]
 tile_set = SubResource("TileSet_nmmna")
 format = 2
-layer_0/tile_data = PackedInt32Array(0, 524289, 0, 65535, 524289, 0, 65534, 524289, 1, 1, 589825, 0, 2, 720897, 0, 3, 458753, 0, 4, 524289, 0, 65539, 720897, 1, 65538, 458753, 1, 65536, 720897, 1, 65537, 720897, 1, 131071, 458753, 1, 196607, 458753, 1, 131072, 720897, 1, 131073, 458753, 1, 131074, 720897, 1, 131075, 720897, 1, 65540, 720897, 1, 131070, 655361, 1, 5, 524289, 0, 6, 589825, 0, 7, 786433, 0, 65543, 786433, 1, 131079, 786433, 1, 196606, 655361, 1, 131078, 720897, 1, 131077, 720897, 1, 131076, 458753, 1, 65541, 458753, 1, 65542, 458753, 1, -65531, 917505, 4, -65536, 524289, 4, -65534, 1048577, 5, -1, 917505, 5)
+layer_0/tile_data = PackedInt32Array(0, 524289, 0, 65535, 524289, 0, 65534, 524289, 1, 1, 589825, 0, 2, 720897, 0, 3, 458753, 0, 4, 524289, 0, 65539, 720897, 1, 65538, 458753, 1, 65536, 720897, 1, 65537, 720897, 1, 131071, 458753, 1, 196607, 458753, 1, 131072, 720897, 1, 131073, 458753, 1, 131074, 720897, 1, 131075, 720897, 1, 65540, 720897, 1, 131070, 655361, 1, 5, 524289, 0, 6, 589825, 0, 7, 786433, 0, 65543, 786433, 1, 131079, 786433, 1, 196606, 655361, 1, 131078, 720897, 1, 131077, 720897, 1, 131076, 458753, 1, 65541, 458753, 1, 65542, 458753, 1, -65531, 917505, 4, -65534, 1048577, 5, -1, 917505, 5)
 
 [node name="Collisions" type="StaticBody2D" parent="." unique_id=1187232500]
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Collisions" unique_id=900766296]
+position = Vector2(0, -3)
 polygon = PackedVector2Array(107, 3, 125, 3, 124, 46, 280, 48, 277, -127, 290, -127, 292, 47, 292, 56, 40, 56, -41, 56, -40, -131, -29, -131, -29, 4)
+
+[node name="Player" parent="." unique_id=1382188466 instance=ExtResource("3_w1dqb")]
+position = Vector2(127, -48)
+scale = Vector2(0.578574, 0.578574)
+
+[node name="Camera2D2" type="Camera2D" parent="Player" unique_id=1154324383]
+position = Vector2(-3, -11)
+zoom = Vector2(3.7, 3.7)
+limit_left = -30
+limit_top = -133
+limit_right = 280
+limit_bottom = 42
+position_smoothing_enabled = true

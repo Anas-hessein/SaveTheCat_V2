@@ -3,3 +3,9 @@ res://script/racon.gd
 res://scenes/lobby_level.tscn
 res://scenes/player.tscn
 res://script/player.gd
+res://script/global.gd
+res://scenes/stage_level.tscn
+res://script/stage_level.gd
+res://lobby_level.gd
+res://scenes/bird_enemy.tscn
+res://scenes/game_1.tscn

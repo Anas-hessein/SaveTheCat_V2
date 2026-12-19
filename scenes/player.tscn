@@ -175,8 +175,8 @@ animations = [{
 "speed": 11.0
 }]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_chxeh"]
-radius = 8.0
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tuyoq"]
+size = Vector2(19, 15)
 
 [node name="Player" type="CharacterBody2D" unique_id=1382188466]
 script = ExtResource("1_g2els")
@@ -186,8 +186,15 @@ position = Vector2(1, -9)
 sprite_frames = SubResource("SpriteFrames_chxeh")
 animation = &"idle"
 autoplay = "idle"
-frame_progress = 0.52629334
+frame_progress = 0.51996905
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=592849892]
-position = Vector2(-1, 7)
-shape = SubResource("CircleShape2D_chxeh")
+position = Vector2(-2.5, 8)
+shape = SubResource("RectangleShape2D_tuyoq")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=891578187]
+position = Vector2(-3, -11)
+enabled = false
+zoom = Vector2(3.7, 3.7)
+limit_bottom = 150
+position_smoothing_enabled = true

@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://topbevrvt61u"]
 
-[ext_resource type="Texture2D" uid="uid://bji4u87y4ql7k" path="res://assets/Ocean_5/5.png" id="1_s0iwv"]
+[ext_resource type="Texture2D" path="res://assets/Ocean_5/5.png" id="1_s0iwv"]
+[ext_resource type="Script" uid="uid://drn4a3if4uqq1" path="res://script/stage_level.gd" id="1_wu7vh"]
 [ext_resource type="Texture2D" uid="uid://x53rhiejfiad" path="res://assets/sheet.png" id="2_3dg8u"]
+[ext_resource type="PackedScene" uid="uid://x37ogllew5qs" path="res://scenes/player.tscn" id="3_3dg8u"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wu7vh"]
 texture = ExtResource("2_3dg8u")
@@ -116,6 +118,7 @@ size = Vector2(354, 107)
 size = Vector2(20, 87)
 
 [node name="StageLevel" type="Node2D" unique_id=1223391795]
+script = ExtResource("1_wu7vh")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=439678167]
 position = Vector2(491.99997, -177.00009)
@@ -133,7 +136,7 @@ layer_1/tile_data = PackedInt32Array(-65528, 1048576, 6, -65519, 1048576, 5, -65
 [node name="Collisions" type="StaticBody2D" parent="." unique_id=845895310]
 
 [node name="GroundCollisionShape2D" type="CollisionShape2D" parent="Collisions" unique_id=673326535]
-position = Vector2(176, 57.5)
+position = Vector2(176, 54.5)
 shape = SubResource("RectangleShape2D_wekba")
 
 [node name="LeftWallCollisionShape2D" type="CollisionShape2D" parent="Collisions" unique_id=887358146]
@@ -143,3 +146,6 @@ shape = SubResource("RectangleShape2D_uxtgf")
 [node name="RightWallCollisionShape2D2" type="CollisionShape2D" parent="Collisions" unique_id=816609549]
 position = Vector2(357, -36)
 shape = SubResource("RectangleShape2D_uxtgf")
+
+[node name="Player" parent="." unique_id=1382188466 instance=ExtResource("3_3dg8u")]
+position = Vector2(35, -19)
