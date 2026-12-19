@@ -1,0 +1,129 @@
+[gd_scene format=3 uid="uid://dimukugd04v0o"]
+
+[ext_resource type="Texture2D" uid="uid://bji4u87y4ql7k" path="res://assets/Ocean_5/5.png" id="1_qxsv6"]
+[ext_resource type="Texture2D" uid="uid://x53rhiejfiad" path="res://assets/sheet.png" id="2_w1dqb"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6ykjv"]
+texture = ExtResource("2_w1dqb")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+16:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+16:1/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+16:2/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+16:3/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+16:4/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+16:5/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+16:6/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_nmmna"]
+sources/1 = SubResource("TileSetAtlasSource_6ykjv")
+
+[node name="LobbyLevel" type="Node2D" unique_id=1853234328]
+
+[node name="BackgroundSprites" type="StaticBody2D" parent="." unique_id=399357212]
+
+[node name="Background" type="Sprite2D" parent="BackgroundSprites" unique_id=1162329001]
+position = Vector2(125.00001, -39)
+scale = Vector2(0.15017359, 0.1501736)
+texture = ExtResource("1_qxsv6")
+
+[node name="GroundTileMap" type="TileMap" parent="BackgroundSprites" unique_id=1501841367]
+tile_set = SubResource("TileSet_nmmna")
+format = 2
+layer_0/tile_data = PackedInt32Array(0, 524289, 0, 65535, 524289, 0, 65534, 524289, 1, 1, 589825, 0, 2, 720897, 0, 3, 458753, 0, 4, 524289, 0, 65539, 720897, 1, 65538, 458753, 1, 65536, 720897, 1, 65537, 720897, 1, 131071, 458753, 1, 196607, 458753, 1, 131072, 720897, 1, 131073, 458753, 1, 131074, 720897, 1, 131075, 720897, 1, 65540, 720897, 1, 131070, 655361, 1, 5, 524289, 0, 6, 589825, 0, 7, 786433, 0, 65543, 786433, 1, 131079, 786433, 1, 196606, 655361, 1, 131078, 720897, 1, 131077, 720897, 1, 131076, 458753, 1, 65541, 458753, 1, 65542, 458753, 1, -65531, 917505, 4, -65536, 524289, 4, -65534, 1048577, 5, -1, 917505, 5)
+
+[node name="Collisions" type="StaticBody2D" parent="." unique_id=1187232500]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Collisions" unique_id=900766296]
+polygon = PackedVector2Array(107, 3, 125, 3, 124, 46, 280, 48, 277, -127, 290, -127, 292, 47, 292, 56, 40, 56, -41, 56, -40, -131, -29, -131, -29, 4)

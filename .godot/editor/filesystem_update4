@@ -1,2 +1,5 @@
 res://scenes/racon.tscn
 res://script/racon.gd
+res://scenes/lobby_level.tscn
+res://scenes/player.tscn
+res://script/player.gd
