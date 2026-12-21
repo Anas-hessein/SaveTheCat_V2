@@ -152,7 +152,7 @@ shape = SubResource("RectangleShape2D_uxtgf")
 position = Vector2(38, -38)
 
 [node name="BirdEnemy" parent="." unique_id=502408039 instance=ExtResource("5_cs0ac")]
-position = Vector2(260, -129)
+position = Vector2(257, -130)
 scale = Vector2(0.36000064, 0.36000064)
 
 [node name="BirdEnemy2" parent="." unique_id=1142146460 instance=ExtResource("5_cs0ac")]

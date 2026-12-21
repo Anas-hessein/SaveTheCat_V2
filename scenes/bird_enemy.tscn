@@ -168,7 +168,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_dw2o4")
 }],
-"loop": true,
+"loop": false,
 "name": &"attack",
 "speed": 8.0
 }, {
@@ -182,7 +182,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_2i4qp")
 }],
-"loop": true,
+"loop": false,
 "name": &"death",
 "speed": 4.0
 }, {
@@ -240,7 +240,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ku6fd")
 }],
-"loop": true,
+"loop": false,
 "name": &"hurt",
 "speed": 7.0
 }]
@@ -265,7 +265,7 @@ script = ExtResource("1_73c7o")
 scale = Vector2(4.92, 4.92)
 sprite_frames = SubResource("SpriteFrames_se517")
 animation = &"hurt"
-frame_progress = 0.050001115
+autoplay = "fly"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=493696988]
 position = Vector2(3, 15.5)
