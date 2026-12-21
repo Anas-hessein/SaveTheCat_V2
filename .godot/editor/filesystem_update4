@@ -3,3 +3,4 @@ res://script/player.gd
 res://scenes/stage_level.tscn
 res://script/global.gd
 res://scenes/bird_enemy.tscn
+res://script/bird_enemy.gd
