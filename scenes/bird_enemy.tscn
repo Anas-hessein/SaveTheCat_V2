@@ -114,7 +114,16 @@ animations = [{
 radius = 18.0
 height = 39.0
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_73c7o"]
+radius = 8.062258
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_r8h4e"]
+radius = 19.0
+height = 38.0
+
 [node name="BirdEnemy" type="CharacterBody2D" unique_id=502408039]
+collision_layer = 2
+collision_mask = 2
 script = ExtResource("1_73c7o")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1473230899]
@@ -126,3 +135,26 @@ frame_progress = 0.02912455
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=493696988]
 position = Vector2(3, 15.5)
 shape = SubResource("CapsuleShape2D_byph2")
+
+[node name="Timer" type="Timer" parent="." unique_id=1145926551]
+autostart = true
+
+[node name="EnemyHurtbox" type="Area2D" parent="." unique_id=1727251022]
+collision_layer = 8
+collision_mask = 16
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EnemyHurtbox" unique_id=1884733267]
+position = Vector2(18, 21)
+shape = SubResource("CircleShape2D_73c7o")
+
+[node name="EnemyHitbox" type="Area2D" parent="." unique_id=1110229307]
+collision_layer = 4
+collision_mask = 32
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EnemyHitbox" unique_id=150880582]
+position = Vector2(3, 15)
+shape = SubResource("CapsuleShape2D_r8h4e")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

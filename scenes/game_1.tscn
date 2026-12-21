@@ -153,7 +153,7 @@ sources/0 = SubResource("TileSetAtlasSource_neyee")
 script = ExtResource("1_ygnno")
 
 [node name="Player" parent="." unique_id=1382188466 instance=ExtResource("1_pncae")]
-position = Vector2(74, 63)
+position = Vector2(83, 46)
 
 [node name="Camera2D2" type="Camera2D" parent="Player" unique_id=177603076]
 position = Vector2(-3, -11)

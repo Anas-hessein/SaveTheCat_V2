@@ -1,5 +1,5 @@
 72322a848ab928aa5c89f0cb78209805
-::res://::1797683685
+::res://::1797819873
 default_bus_layout.tres::AudioBusLayout::4600373515087343884::1795607229::0::1::::<><><>0<>0<><>::
 export_presets.cfg::TextFile::-1::1795607229::0::1::::<><><>0<>0<><>::
 icon.svg::CompressedTexture2D::236761262863343309::1795607229::1795608631::1::::<><><>0<>0<>1f96005d38ba75289cf775ce74e531b0<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
@@ -114,28 +114,28 @@ MiniWolf.png::CompressedTexture2D::3065496455335720184::1675659041::1797682798::
 ::res://fonts/::1795608630
 PixelOperator8-Bold.ttf::FontFile::4048471139248461379::1795607229::1795608630::1::::<><><>0<>0<>2c63adbad246b80dd6e073f890aa3793<>res://.godot/imported/PixelOperator8-Bold.ttf-9816dd625e887c8fd6e5634edb7d64db.fontdata::
 PixelOperator8.ttf::FontFile::2107349792469363045::1795607229::1795608630::1::::<><><>0<>0<>ab8b605d5e6f33cbad40e65a8d675b4a<>res://.godot/imported/PixelOperator8.ttf-47b55c2c6c56107c69fa972cdf12fcff.fontdata::
-::res://scenes/::1797683687
-bird_enemy.tscn::PackedScene::3408104803718254599::1797683569::0::1::::<><><>0<>0<><>::uid://c21wffqlb8sry::::res://script/bird_enemy.gd<>uid://bkdoj0d5w3412::::res://assets/Outline/MiniBird.png
+::res://scenes/::1797771853
+bird_enemy.tscn::PackedScene::3408104803718254599::1797770205::0::1::::<><><>0<>0<><>::uid://c21wffqlb8sry::::res://script/bird_enemy.gd<>uid://bkdoj0d5w3412::::res://assets/Outline/MiniBird.png
 coin.tscn::PackedScene::783778451782466955::1795608843::0::1::::<><><>0<>0<><>::uid://cdh0rsdk1utub::::res://script/coin.gd<>uid://4asd75x5glho::::res://assets/Full Coins.png<>uid://cev8qydl523xe::::res://assets/music/coin01.wav
 done_screen.tscn::PackedScene::549628240566807619::1795607229::0::1::::<><><>0<>0<><>::
 gameover.tscn::PackedScene::503724024175373334::1795608943::0::1::::<><><>0<>0<><>::uid://w5xvmth4tbnl::::res://script/gameover.gd<>uid://bxxdy01fv8pxb::::res://fonts/PixelOperator8-Bold.ttf<>uid://5a20jerkx6hd::::res://fonts/PixelOperator8.ttf<>uid://c6l8av8a80jv2::::res://assets/b5e744563e38673500f826e1863cb661.jpg<>uid://cdh6j1fkrjbbc::::res://script/button.gd
-game_1.tscn::PackedScene::2384876581499916356::1797683591::0::1::::<><><>0<>0<><>::uid://x37ogllew5qs::::res://scenes/player.tscn<>uid://b8vrbgd8hpjef::::res://script/game_1.gd<>uid://x53rhiejfiad::::res://assets/sheet.png<>uid://lfwymm3g4x8f::::res://scenes/coin.tscn<>uid://cw801sae2w6f8::::res://scenes/killzone.tscn<>uid://weuov7cc32j7::::res://scenes/racon.tscn<>uid://celfurtha0rjp::::res://assets/heart pixel art 16x16.png<>uid://1b43ofjph4y::::res://scenes/Slime.tscn<>uid://drwexjyfvgm20::::res://scenes/touchcontrols.tscn
+game_1.tscn::PackedScene::2384876581499916356::1797769224::0::1::::<><><>0<>0<><>::uid://x37ogllew5qs::::res://scenes/player.tscn<>uid://b8vrbgd8hpjef::::res://script/game_1.gd<>uid://x53rhiejfiad::::res://assets/sheet.png<>uid://lfwymm3g4x8f::::res://scenes/coin.tscn<>uid://cw801sae2w6f8::::res://scenes/killzone.tscn<>uid://weuov7cc32j7::::res://scenes/racon.tscn<>uid://celfurtha0rjp::::res://assets/heart pixel art 16x16.png<>uid://1b43ofjph4y::::res://scenes/Slime.tscn<>uid://drwexjyfvgm20::::res://scenes/touchcontrols.tscn
 game_2.tscn::PackedScene::8771614865567674159::1795608866::0::1::::<><><>0<>0<><>::uid://jff4l41xp6sa::::res://script/game_2.gd<>uid://x37ogllew5qs::::res://scenes/player.tscn<>uid://x53rhiejfiad::::res://assets/sheet.png<>uid://lfwymm3g4x8f::::res://scenes/coin.tscn<>uid://cw801sae2w6f8::::res://scenes/killzone.tscn<>uid://celfurtha0rjp::::res://assets/heart pixel art 16x16.png<>uid://1b43ofjph4y::::res://scenes/Slime.tscn<>uid://drwexjyfvgm20::::res://scenes/touchcontrols.tscn
 killzone.tscn::PackedScene::6386685694406602151::1795608879::0::1::::<><><>0<>0<><>::uid://cmme6rwv8ca7d::::res://script/killzone.gd
 leveltransition.tscn::PackedScene::8265127575204309194::1795608884::0::1::::<><><>0<>0<><>::uid://t2n826anwcpj::::res://script/leveltransition.gd
-lobby_level.tscn::PackedScene::7746778590933366796::1797683742::0::1::::<><><>0<>0<><>::uid://b1x8d0x6fluo8::::res://lobby_level.gd<>res://assets/Ocean_5/5.png<>uid://x53rhiejfiad::::res://assets/sheet.png<>uid://x37ogllew5qs::::res://scenes/player.tscn
+lobby_level.tscn::PackedScene::7746778590933366796::1797683840::0::1::::<><><>0<>0<><>::uid://b1x8d0x6fluo8::::res://script/lobby_level.gd<>uid://bji4u87y4ql7k::::res://assets/backgrounds/Ocean_5/5.png<>uid://x53rhiejfiad::::res://assets/sheet.png<>uid://x37ogllew5qs::::res://scenes/player.tscn
 node_2d.tscn::PackedScene::3423708262531275789::1795609214::0::1::::<><><>0<>0<><>::uid://btgv2c0apq3bx::::res://script/node_2d.gd<>uid://c6l8av8a80jv2::::res://assets/b5e744563e38673500f826e1863cb661.jpg<>uid://cdh6j1fkrjbbc::::res://script/button.gd<>uid://5a20jerkx6hd::::res://fonts/PixelOperator8.ttf
-player.tscn::PackedScene::1674114258310598330::1797681642::0::1::::<><><>0<>0<><>::uid://ln5oxmolsrwi::::res://assets/3 Cat/Idle.png<>uid://bcvdvw6c6k3kb::::res://script/player.gd<>uid://ehj8vdtqgtho::::res://assets/3 Cat/Attack.png<>uid://ckjviwsht3e70::::res://assets/3 Cat/Death.png<>uid://ca3yerva0fju6::::res://assets/3 Cat/Walk.png<>uid://dbljhv0tjosk4::::res://assets/3 Cat/Hurt.png
+player.tscn::PackedScene::1674114258310598330::1797771853::0::1::::<><><>0<>0<><>::uid://ln5oxmolsrwi::::res://assets/3 Cat/Idle.png<>uid://bcvdvw6c6k3kb::::res://script/player.gd<>uid://ehj8vdtqgtho::::res://assets/3 Cat/Attack.png<>uid://ckjviwsht3e70::::res://assets/3 Cat/Death.png<>uid://ca3yerva0fju6::::res://assets/3 Cat/Walk.png<>uid://dbljhv0tjosk4::::res://assets/3 Cat/Hurt.png
 racon.tscn::PackedScene::1553652564541719294::1797669097::0::1::::<><><>0<>0<><>::uid://07l6uuqkg1lb::::res://assets/sRaccoon_free.png<>uid://brmjtt5elrktm::::res://script/racon.gd<>uid://b5s0nd32ko472::::res://assets/sRaccoon_hurt_death.png
 settingsmenu.tscn::PackedScene::565974812421236124::1795608895::0::1::::<><><>0<>0<><>::uid://smuieik5l2ms::::res://script/settingsmenu.gd<>uid://5a20jerkx6hd::::res://fonts/PixelOperator8.ttf
 Slime.tscn::PackedScene::53787819142431286::1795610176::0::1::::<><><>0<>0<><>::uid://lghkieaf3qdc::::res://script/slime.gd<>uid://07l6uuqkg1lb::::res://assets/sRaccoon_free.png
-stage_level.tscn::PackedScene::1363402101700396108::1797681505::0::1::::<><><>0<>0<><>::uid://bji4u87y4ql7k::::res://assets/Ocean_5/5.png<>uid://drn4a3if4uqq1::::res://script/stage_level.gd<>uid://x53rhiejfiad::::res://assets/sheet.png<>uid://x37ogllew5qs::::res://scenes/player.tscn
+stage_level.tscn::PackedScene::1363402101700396108::1797770607::0::1::::<><><>0<>0<><>::uid://drn4a3if4uqq1::::res://script/stage_level.gd<>uid://x53rhiejfiad::::res://assets/sheet.png<>uid://bji4u87y4ql7k::::res://assets/backgrounds/Ocean_5/5.png<>uid://x37ogllew5qs::::res://scenes/player.tscn<>uid://bos58ulxyvemx::::res://scenes/bird_enemy.tscn
 timer.tscn::PackedScene::5278516840348998095::1795608908::0::1::::<><><>0<>0<><>::uid://drxx5ulnnpar0::::res://script/timer.gd
 titlescreen.tscn::PackedScene::5376052116268724259::1795608914::0::1::::<><><>0<>0<><>::uid://l83idm28ledt::::res://script/titlescreen.gd<>uid://c6l8av8a80jv2::::res://assets/b5e744563e38673500f826e1863cb661.jpg
 touchcontrols.tscn::PackedScene::8398173154786995327::1795607229::0::1::::<><><>0<>0<><>::uid://clfy65bp7ap56::::res://assets/Square_premade_buttons_16x16px.png
 youwon.tscn::PackedScene::5549334043345246618::1795608943::0::1::::<><><>0<>0<><>::uid://w5xvmth4tbnl::::res://script/gameover.gd<>uid://bxxdy01fv8pxb::::res://fonts/PixelOperator8-Bold.ttf<>uid://5a20jerkx6hd::::res://fonts/PixelOperator8.ttf<>uid://cdh6j1fkrjbbc::::res://script/button.gd<>uid://c6l8av8a80jv2::::res://assets/b5e744563e38673500f826e1863cb661.jpg
-::res://script/::1797683684
-bird_enemy.gd::GDScript::6722958957865083162::1797683498::0::1::::<>CharacterBody2D<><>0<>0<><>::
+::res://script/::1797771853
+bird_enemy.gd::GDScript::6722958957865083162::1797770607::0::1::::<>CharacterBody2D<><>0<>0<><>::
 button.gd::GDScript::4999758215308174848::1795935375::0::1::::<>Button<><>0<>0<><>::
 coin.gd::GDScript::4999407776438886069::1795935375::0::1::::<>Area2D<><>0<>0<><>::
 Event_controller.gd::GDScript::2157970103645913784::1795935375::0::1::::<>Node<><>0<>0<><>::
@@ -143,13 +143,13 @@ gameover.gd::GDScript::1607520545153172945::1795935375::0::1::::<>Control<><>0<>
 game_1.gd::GDScript::4747038752538197369::1795935376::0::1::::<>Node2D<><>0<>0<><>::
 game_2.gd::GDScript::642377478268527048::1795935376::0::1::::<>Node2D<><>0<>0<><>::
 Game_controller.gd::GDScript::453109900699613408::1795935376::0::1::::<>Node<><>0<>0<><>::
-global.gd::GDScript::4337409015682629823::1797680890::0::1::::<>Node<><>0<>0<><>::
+global.gd::GDScript::4337409015682629823::1797768944::0::1::::<>Node<><>0<>0<><>::
 killzone.gd::GDScript::5640179179554397955::1795935377::0::1::::<>Area2D<><>0<>0<><>::
 leveltransition.gd::GDScript::1390175946624685519::1795935377::0::1::::<>CanvasLayer<><>0<>0<><>::
-node_2d.gd::GDScript::3733718396311119961::1795935377::0::1::::<>Node2D<><>0<>0<><>::
-player.gd::GDScript::2570371159990086405::1797680089::0::1::::Player<>CharacterBody2D<><>0<>0<><>::
-racon.gd::GDScript::3604984986092367090::1797669097::0::1::::RaconEnemy<>CharacterBody2D<><>0<>0<><>::
 lobby_level.gd::GDScript::4260821674798216853::1797681932::0::1::::<>Node2D<><>0<>0<><>::
+node_2d.gd::GDScript::3733718396311119961::1795935377::0::1::::<>Node2D<><>0<>0<><>::
+player.gd::GDScript::2570371159990086405::1797771853::0::1::::Player<>CharacterBody2D<><>0<>0<><>::
+racon.gd::GDScript::3604984986092367090::1797669097::0::1::::RaconEnemy<>CharacterBody2D<><>0<>0<><>::
 settingsmenu.gd::GDScript::1289400567686612878::1795935378::0::1::::<>Control<><>0<>0<><>::
 slime.gd::GDScript::784906849804948696::1795935378::0::1::::<>Node2D<><>0<>0<><>::
 stage_level.gd::GDScript::8381071579797833610::1797681642::0::1::::<>Node2D<><>0<>0<><>::

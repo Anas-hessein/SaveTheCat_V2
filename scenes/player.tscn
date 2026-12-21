@@ -178,15 +178,17 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tuyoq"]
 size = Vector2(19, 15)
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_tuyoq"]
+radius = 8.062258
+
 [node name="Player" type="CharacterBody2D" unique_id=1382188466]
 script = ExtResource("1_g2els")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1045331358]
 position = Vector2(1, -9)
 sprite_frames = SubResource("SpriteFrames_chxeh")
-animation = &"idle"
+animation = &"walk"
 autoplay = "idle"
-frame_progress = 0.51996905
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=592849892]
 position = Vector2(-2.5, 8)
@@ -198,3 +200,20 @@ enabled = false
 zoom = Vector2(3.7, 3.7)
 limit_bottom = 150
 position_smoothing_enabled = true
+
+[node name="Hurtbox" type="Area2D" parent="." unique_id=568294058]
+collision_layer = 8
+collision_mask = 16
+monitorable = false
+
+[node name="player_hurtbox" type="CollisionShape2D" parent="Hurtbox" unique_id=1278727520]
+position = Vector2(7, -1)
+shape = SubResource("CircleShape2D_tuyoq")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1373022414]
+collision_layer = 4
+collision_mask = 32
+monitorable = false
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Hitbox" unique_id=128498158]
+polygon = PackedVector2Array(-10, 2, -13, 3, -11, 8, -11, 13, -7, 13, -4, 8, 0, 9, 7, 9, 9, 6, 15, 4, 16, -1, 13, -4, 8, -4, 7, 0, 2, 1, -8, 1)
