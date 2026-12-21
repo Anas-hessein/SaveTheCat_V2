@@ -80,19 +80,23 @@ func start_attack(type: String):
 	current_attack= true
 	attack_type = type
 	
-	if animated_sprite.sprite_frames and animated_sprite.sprite_frames.has_animation("attack"):
+	var has_attack := animated_sprite.sprite_frames and animated_sprite.sprite_frames.has_animation("attack")
+	if has_attack:
 		animated_sprite.play("attack")
 	
 	var hit_targets: Array = []
-	
 	hitbox.set_deferred("monitoring", true)
 	await get_tree().physics_frame
 	
 	for area in hitbox.get_overlapping_areas():
 		_apply_hit_to_area(area, hit_targets)
-		
-	await get_tree().create_timer(0.18).timeout
+	
+	
+	await get_tree().create_timer(0.2).timeout
 	hitbox.set_deferred("monitoring", false)
+	
+	if has_attack and animated_sprite.animation == "attack" and animated_sprite.is_playing():
+		await animated_sprite.animation_finished
 	current_attack = false
 	
 	var direction := Input.get_axis("move_left", "move_right")

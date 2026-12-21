@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://bos58ulxyvemx"]
 
 [ext_resource type="Script" uid="uid://c21wffqlb8sry" path="res://script/bird_enemy.gd" id="1_73c7o"]
-[ext_resource type="Texture2D" uid="uid://bkdoj0d5w3412" path="res://assets/Outline/MiniBird.png" id="1_byph2"]
 [ext_resource type="Texture2D" uid="uid://cmgnk166iuveh" path="res://assets/Without outline/MiniBird_Attack.png" id="2_t6077"]
 [ext_resource type="Texture2D" uid="uid://ccpai4duc3at4" path="res://assets/Without outline/MiniBird_Hurt.png" id="3_r8h4e"]
+[ext_resource type="Texture2D" uid="uid://yvcpbk6soap7" path="res://assets/Without outline/MiniBird.png" id="3_t6077"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1qxvi"]
 atlas = ExtResource("2_t6077")
@@ -54,31 +54,31 @@ atlas = ExtResource("2_t6077")
 region = Rect2(48, 32, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_kbd0b"]
-atlas = ExtResource("1_byph2")
+atlas = ExtResource("3_t6077")
 region = Rect2(0, 32, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wbu43"]
-atlas = ExtResource("1_byph2")
+atlas = ExtResource("3_t6077")
 region = Rect2(16, 32, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2i4qp"]
-atlas = ExtResource("1_byph2")
+atlas = ExtResource("3_t6077")
 region = Rect2(32, 32, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2mrbk"]
-atlas = ExtResource("1_byph2")
+atlas = ExtResource("3_t6077")
 region = Rect2(0, 16, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_fviyf"]
-atlas = ExtResource("1_byph2")
+atlas = ExtResource("3_t6077")
 region = Rect2(16, 16, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_kamfn"]
-atlas = ExtResource("1_byph2")
+atlas = ExtResource("3_t6077")
 region = Rect2(32, 16, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_00krn"]
-atlas = ExtResource("1_byph2")
+atlas = ExtResource("3_t6077")
 region = Rect2(48, 16, 16, 16)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_kp7tu"]
@@ -264,7 +264,7 @@ script = ExtResource("1_73c7o")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1473230899]
 scale = Vector2(4.92, 4.92)
 sprite_frames = SubResource("SpriteFrames_se517")
-animation = &"hurt"
+animation = &"attack"
 autoplay = "fly"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=493696988]
