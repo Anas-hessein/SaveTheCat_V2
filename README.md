@@ -15,10 +15,10 @@ Save The Cat V2 is a 2D side scrolling platformer game. It has a 3 different lev
 
 ## ScreenShots
 <div align="center">
-<img width="270" alt="WhatsApp Image 2026-12-21 at 11 36 39 (1)" src="https://github.com/user-attachments/assets/2b72fb81-8661-4215-8b34-66e7a4fa7b5a" />
-<img width="270"alt="WhatsApp Image 2026-12-21 at 11 36 39 (2)" src="https://github.com/user-attachments/assets/15f27263-574b-4a57-9276-e8a102f3b8b4" />
-<img width="270"" alt="Screenshot 2026-12-21 113615" src="https://github.com/user-attachments/assets/d63b2506-1681-4187-a57a-f4b19fe25db9" />
-<img width="270" alt="WhatsApp Image 2026-12-21 at 11 36 39" src="https://github.com/user-attachments/assets/93b13de3-45c2-4810-af47-5d4b1a6b7e89" />
+<img width="400" alt="WhatsApp Image 2026-12-21 at 11 36 39 (1)" src="https://github.com/user-attachments/assets/2b72fb81-8661-4215-8b34-66e7a4fa7b5a" />
+<img width="400"alt="WhatsApp Image 2026-12-21 at 11 36 39 (2)" src="https://github.com/user-attachments/assets/15f27263-574b-4a57-9276-e8a102f3b8b4" />
+<img width="400"" alt="Screenshot 2026-12-21 113615" src="https://github.com/user-attachments/assets/d63b2506-1681-4187-a57a-f4b19fe25db9" />
+<img width="400" alt="WhatsApp Image 2026-12-21 at 11 36 39" src="https://github.com/user-attachments/assets/93b13de3-45c2-4810-af47-5d4b1a6b7e89" />
 
 </div>
 
