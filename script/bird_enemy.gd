@@ -51,8 +51,8 @@ func take_damage(amount: int, knock_dir: float = 0.0):
 	hp -= amount
 	knockback = Vector2(knock_dir * 180.0, -90.0)
 	
-	if animated_sprite.sprite_frames and animated_sprite.sprite_frames.has_animation("hit"):
-		animated_sprite.play("hit")
+	if animated_sprite.sprite_frames and animated_sprite.sprite_frames.has_animation("hurt"):
+		animated_sprite.play("hurt")
 	
 	animated_sprite.modulate = Color(1.0, 0.35, 0.35)
 	var tween = create_tween()
@@ -60,6 +60,7 @@ func take_damage(amount: int, knock_dir: float = 0.0):
 	
 	if hp <= 0:
 		die()
+	print("bird hp:", hp)
 
 
 func die():
@@ -72,11 +73,8 @@ func die():
 	queue_free()
 
 
-func _on_enemy_hurtbox_area_entered(area: Area2D) -> void:
-	if area.name == "Hitbox" and area.get_parent() is Player:
-		var player_node = area.get_parent() as Player
-		take_damage(player_node.get_attack_damage(), player_node.facing)
-
+func _on_enemy_hurtbox_area_entered(area: Area2D):
+	pass
 
 func _on_bir_timer_timeout() -> void:
 	timer.wait_time = choose([0.5, 0.8])

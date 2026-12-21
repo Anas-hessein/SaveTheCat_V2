@@ -21,6 +21,8 @@ var attack_type: String = ""
 var current_attack: bool = false
 var invulnerable: bool = false
 var facing: int = 1
+var is_dead: bool = false
+
 
 func _ready() -> void:
 	Global.playerBody = self
@@ -31,8 +33,12 @@ func _ready() -> void:
 
 
 func _physics_process(delta):
-	if not is_on_floor():
-		velocity.y += gravity * delta
+	if is_dead:
+		velocity.x = move_toward(velocity.x, 0, speed)
+		if not is_on_floor():
+			velocity.y += gravity * delta
+		move_and_slide()
+		return
 
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = jump_power
@@ -60,15 +66,24 @@ func _physics_process(delta):
 
 
 func start_attack(type: String):
-	current_attack = true
+	if current_attack:
+		return
+	current_attack= true
+	attack_type = type
+	
 	if animated_sprite.sprite_frames and animated_sprite.sprite_frames.has_animation("attack"):
 		animated_sprite.play("attack")
-	
-	hitbox.monitoring = true
-	await get_tree().create_timer(0.18).timeout
-	hitbox.monitoring = false
-	current_attack = false
 
+	hitbox.set_deferred("monitoring", true)
+	await get_tree().physics_frame
+	for area in hitbox.get_overlapping_areas():
+		_on_hitbox_area_entered(area)
+	await get_tree().create_timer(0.18).timeout
+	hitbox.set_deferred("monitoring", false)
+	current_attack = false
+	
+	var direction := Input.get_axis("move_left", "move_right")
+	handle_movement_animation(direction)
 
 func get_attack_damage():
 	match attack_type:
@@ -81,8 +96,10 @@ func get_attack_damage():
 
 
 func  _on_hitbox_area_entered(area: Area2D):
+	if not current_attack:
+		return
 	var target := area.get_parent()
-	if target and target.has_method("take_damage"):
+	if target and target != self and target.has_method("take_damage"):
 		target.take_damage(get_attack_damage(), facing)
 
 
@@ -117,6 +134,9 @@ func take_damage(amount: int, knock_dir: float = 0.0):
 	invuln_timer.start()
 	
 	if health == 0:
+		is_dead = true
+		hitbox.set_deferred("monitoring", false)
+		hurtbox.set_deferred("monitoring", false)
 		died.emit()
 		if animated_sprite.sprite_frames and animated_sprite.sprite_frames.has_animation("death"):
 			animated_sprite.play("death")
@@ -127,14 +147,17 @@ func _on_me_timer_timeout() -> void:
 	modulate = Color.WHITE
 
 
+
 func handle_movement_animation(dir: float):
-	if current_attack:
+	if is_dead or current_attack:
 		return
 	if is_on_floor():
-		if absf(velocity.x) < 1.0: 
+		if absf(velocity.x) < 1.0:
 			animated_sprite.play("idle")
-		else: 
+		else:
 			animated_sprite.play("walk")
+	elif animated_sprite.sprite_frames and animated_sprite.sprite_frames.has_animation("jump"):
+		animated_sprite.play("jump")
 
 func toggle_flip_sprite(dir):
 	animated_sprite.flip_h = dir < 0
