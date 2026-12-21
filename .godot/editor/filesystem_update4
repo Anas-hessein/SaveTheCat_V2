@@ -1,6 +1,7 @@
-res://scenes/player.tscn
-res://script/player.gd
+res://scenes/node_2d.tscn
+res://script/node_2d.gd
+res://script/leveltransition.gd
+res://scenes/game_2.tscn
+res://script/game_2.gd
 res://scenes/stage_level.tscn
-res://script/global.gd
-res://scenes/bird_enemy.tscn
-res://script/bird_enemy.gd
+res://script/stage_level.gd

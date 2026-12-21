@@ -49,11 +49,11 @@ texture = ExtResource("1_6d6rd")
 clip_contents = false
 offset_left = 84.0
 offset_top = 76.0
-offset_right = 719.0
+offset_right = 952.0
 offset_bottom = 265.0
 theme_override_constants/outline_size = 20
 theme_override_font_sizes/normal_font_size = 102
-text = "Save the Cat"
+text = "Save the Cat V2"
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=509134971]
 offset_left = 44.0

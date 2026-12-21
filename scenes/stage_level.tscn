@@ -5,6 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://bji4u87y4ql7k" path="res://assets/backgrounds/Ocean_5/5.png" id="2_wu7vh"]
 [ext_resource type="PackedScene" uid="uid://x37ogllew5qs" path="res://scenes/player.tscn" id="3_3dg8u"]
 [ext_resource type="PackedScene" uid="uid://bos58ulxyvemx" path="res://scenes/bird_enemy.tscn" id="5_cs0ac"]
+[ext_resource type="PackedScene" uid="uid://drwexjyfvgm20" path="res://scenes/touchcontrols.tscn" id="6_uxtgf"]
+[ext_resource type="PackedScene" uid="uid://lfwymm3g4x8f" path="res://scenes/coin.tscn" id="6_wekba"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wu7vh"]
 texture = ExtResource("2_3dg8u")
@@ -165,3 +167,49 @@ collision_mask = 2
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="BirdOnlyCollision" unique_id=1796248690]
 polygon = PackedVector2Array(4, -11, 347, -10, 353, -220, -2, -223, 4, -81, 2, -11, -13, -11, -36, -248, 395, -254, 386, 9, 15, 4, 3, 2)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1434852439]
+unique_name_in_owner = true
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=767653038]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="HealthBar" type="ProgressBar" parent="CanvasLayer/Control" unique_id=491726670]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 2.4720001
+anchor_top = -1.5860001
+anchor_right = 2.4720001
+anchor_bottom = -1.5860001
+offset_left = -98.880005
+offset_top = 63.440002
+offset_right = -94.880005
+offset_bottom = 90.44
+show_percentage = false
+
+[node name="touchcontrols" parent="CanvasLayer" unique_id=2023139955 instance=ExtResource("6_uxtgf")]
+
+[node name="coins" type="Node2D" parent="." unique_id=758249458]
+
+[node name="Coin" parent="coins" unique_id=1869812714 instance=ExtResource("6_wekba")]
+position = Vector2(86, -40)
+scale = Vector2(0.56, 0.56)
+
+[node name="Coin2" parent="coins" unique_id=1045737146 instance=ExtResource("6_wekba")]
+position = Vector2(175, -54)
+scale = Vector2(0.56, 0.56)
+
+[node name="Coin3" parent="coins" unique_id=277237015 instance=ExtResource("6_wekba")]
+position = Vector2(130, -38)
+scale = Vector2(0.56, 0.56)
+
+[node name="Coin4" parent="coins" unique_id=885454851 instance=ExtResource("6_wekba")]
+position = Vector2(267, -41)
+scale = Vector2(0.56, 0.56)
+
+[node name="Coin5" parent="coins" unique_id=876765782 instance=ExtResource("6_wekba")]
+position = Vector2(214, -36)
+scale = Vector2(0.56, 0.56)
